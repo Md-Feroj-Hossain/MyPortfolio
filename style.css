@@ -777,12 +777,17 @@ section {
     font-size: 35px;
     margin-bottom: 15px;
 }
+.certificate-card {
+    max-width: 380px;
+    overflow: hidden;
+}
 .certificate-image {
     width: 100%;
-    height: 220px;
+    height: 180px;
     object-fit: contain;
     background: #ffffff;
     border-radius: 10px;
-    padding: 8px;
-    margin-bottom: 18px;
+    padding: 10px;
+    margin-bottom: 15px;
+    display: block;
 }
